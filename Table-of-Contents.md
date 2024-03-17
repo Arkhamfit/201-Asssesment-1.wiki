@@ -12,4 +12,18 @@
 
 ## 2. Project Parameters
 
-2.1 
+2.1 Constraints
+
+## 3. Gameplay Overview
+
+3.1 Core Functionality/Mechanisms
+
+## 4. UI
+
+4.1 UI Screens
+
+4.1.1 Main Menu
+
+4.1.2 Game Screen
+
+4.1.3 Options
