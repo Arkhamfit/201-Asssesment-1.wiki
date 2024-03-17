@@ -14,6 +14,8 @@
 
 2.1 Constraints
 
+2.2 Target Audience
+
 ## 3. Gameplay Overview
 
 3.1 Core Functionality/Mechanisms
